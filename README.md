@@ -10,9 +10,6 @@ The project is built as a modular full-stack application with a React frontend a
 This project implements a Multi-Agent AI system for intelligent document and presentation generation.
 
 Users can:
-
-
-
 - Upload PDF, DOCX, PPTX and image documents
 - Extract and analyze document content
 - Analyze document and presentation structure
